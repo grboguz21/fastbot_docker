@@ -1,0 +1,2 @@
+# Arduino Nano CH340 (1a86:7523)
+SUBSYSTEM=="tty", ATTRS{idVendor}=="1a86", ATTRS{idProduct}=="7523", SYMLINK+="arduino_nano", MODE="0666", GROUP="dialout"
