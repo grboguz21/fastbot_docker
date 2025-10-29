@@ -22,7 +22,7 @@ def generate_launch_description():
                     ('/odom', '/fastbot/odom')]
     )
 
-    delayed_cartographer = TimerAction(period=5.0, actions=[cartographer_node])
+    delayed_cartographer = TimerAction(period=15.0, actions=[cartographer_node])
 
     occupancy_grid_node = Node(
         package='cartographer_ros',
